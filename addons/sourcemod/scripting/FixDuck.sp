@@ -8,7 +8,7 @@ public Plugin myinfo =
 	name = "Duck Fix.",
 	author = "Kamay",
 	description = "Duck Spamming fix.",
-	version = "1.0.2",
+	version = "1.0.3",
 	url = "http://steamcommunity.com/id/nullednull/"
 };
 
